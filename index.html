@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesco Assessment Guide - Foundation Students</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .container {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        max-width: 900px;
+        width: 100%;
+        min-height: 600px;
+        padding: 40px;
+        position: relative;
+    }
+
+    .slide {
+        display: none;
+        animation: fadeIn 0.5s;
+    }
+
+    .slide.active {
+        display: block;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        color: #667eea;
+        font-size: 2em;
+        margin-bottom: 20px;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 10px;
+    }
+
+    h2 {
+        color: #764ba2;
+        font-size: 1.5em;
+        margin: 20px 0 15px 0;
+    }
+
+    h3 {
+        color: #333;
+        font-size: 1.2em;
+        margin: 15px 0 10px 0;
+    }
+
+    .box {
+        background: #f8f9fa;
+        border-left: 4px solid #667eea;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 5px;
+    }
+
+    .warning {
+        background: #fff3cd;
+        border-left: 4px solid #ffc107;
+    }
+
+    .success {
+        background: #d4edda;
+        border-left: 4px solid #28a745;
+    }
+
+    .danger {
+        background: #f8d7da;
+        border-left: 4px solid #dc3545;
+    }
+
+    ul {
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+
+    li {
+        margin: 8px 0;
+        line-height: 1.6;
+    }
+
+    .highlight {
+        background: yellow;
+        padding: 2px 5px;
+        font-weight: bold;
+    }
+
+    .word-count {
+        background: #667eea;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        display: inline-block;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    .navigation {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px solid #e9ecef;
+    }
+
+    button {
+        background: #667eea;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: all 0.3s;
+    }
+
+    button:hover {
+        background: #764ba2;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    button:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    .slide-number {
+        text-align: center;
+        color: #999;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+    }
+
+    th, td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+
+    th {
+        background: #667eea;
+        color: white;
+    }
+
+    .example {
+        background: #e7f3ff;
+        border-left: 4px solid #2196F3;
+        padding: 15px;
+        margin: 15px 0;
+        font-style: italic;
+    }
+
+    .redacted {
+        background: #000;
+        color: #000;
+        padding: 2px 4px;
+        border-radius: 2px;
+        user-select: none;
+    }
+
+    .checklist {
+        list-style: none;
+        margin-left: 0;
+    }
+
+    .checklist li:before {
+        content: "☐ ";
+        font-size: 1.2em;
+        margin-right: 10px;
+    }
+</style>
+```
+
+</head>
+<body>
+    <div class="container">
+        <!-- SLIDE 1: GETTING STARTED -->
+        <div class="slide active" id="slide1">
+            <h1>📋 TESCO ASSESSMENT GUIDE</h1>
+            <h2>Welcome Foundation Students!</h2>
+
+```
+        <div class="box success">
+            <h3>✅ What You Need to Do:</h3>
+            <p>Write a <strong>1500-word business report</strong> about Tesco supermarket in the UK</p>
+        </div>
+
+        <div class="box">
+            <h3>📚 Sources You MUST Use:</h3>
+            <ul>
+                <li><strong>The case study</strong> (pages 2-3 of your assessment PDF)</li>
+                <li><strong>Textbooks from ARU Library:</strong>
+                    <ul>
+                        <li>Fahy & Jobber (2022) - "Foundations of Marketing" 7th edition ⭐ (MAIN ONE)</li>
+                        <li>Kotler & Armstrong - "Principles of Marketing"</li>
+                        <li>Any Economics textbook (for Demand/Supply analysis)</li>
+                        <li>Any Business Studies textbook</li>
+                    </ul>
+                </li>
+                <li><strong>Lecture and seminar materials</strong> from Moodle</li>
+                <li><strong>Reliable websites</strong> - BBC News, The Guardian, Financial Times</li>
+            </ul>
+        </div>
+
+        <div class="box warning">
+            <h3>⚠️ IMPORTANT RULES:</h3>
+            <ul>
+                <li>Word count: <span class="highlight">1350-1650 words</span> (not including cover page & references)</li>
+                <li><span class="highlight">NO NAME</span> on your work - only your student ID number</li>
+                <li>Use <span class="highlight">Arial 12</span>, 1.5 line spacing</li>
+                <li>Minimum <span class="highlight">10 references</span> in Harvard style</li>
+                <li>Submit by <span class="highlight">Friday 13th March 2026, 2pm</span></li>
+            </ul>
+        </div>
+
+        <div class="box danger">
+            <h3>🚫 CRITICAL - ACADEMIC INTEGRITY:</h3>
+            <ul>
+                <li><strong>DO NOT use AI</strong> (ChatGPT, Grammarly AI, or any AI writing tools)</li>
+                <li><strong>DO NOT copy</strong> from websites, textbooks, or these slides</li>
+                <li><strong>DO paraphrase</strong> - put everything in YOUR OWN WORDS</li>
+                <li><strong>CHECK your references are REAL</strong> - don't invent fake sources</li>
+                <li><strong>Use Harvard referencing</strong> from your Learning to Learn class</li>
+            </ul>
+        </div>
+
+        <div class="box warning">
+            <h3>📊 About Turnitin Submission:</h3>
+            <ul>
+                <li><strong>You will see:</strong> Similarity percentage (how much matches other sources)</li>
+                <li><strong>Only tutor sees:</strong> AI detection percentage</li>
+                <li>These are <strong>TWO DIFFERENT things</strong></li>
+                <li>Both need to be low - write in your own words!</li>
+            </ul>
+        </div>
+
+        <div class="box success">
+            <h3>🎯 To Get Good Marks:</h3>
+            <ul>
+                <li>Stay within word count: 1350-1650 words</li>
+                <li>Use your student ID only (stay anonymous)</li>
+                <li>Combine the case study WITH external research</li>
+                <li>Submit on time to get full marks</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 2: COVER PAGE & INTRODUCTION -->
+    <div class="slide" id="slide2">
+        <h1>📄 SECTION 1: Cover Page & Introduction</h1>
+        
+        <h2>Cover Page (0 words)</h2>
+        <div class="box">
+            <h3>What to Include:</h3>
+            <ul class="checklist">
+                <li>Report Title: <strong>"Tesco: Position in the UK Supermarket Marketplace"</strong></li>
+                <li>Module Code: <strong>MOD008096</strong></li>
+                <li>Your ARU Student ID Number (NOT YOUR NAME!)</li>
+                <li>AI Declaration Sheet</li>
+                <li>Date: March 2026</li>
+            </ul>
+        </div>
+
+        <h2>Table of Contents (0 words)</h2>
+        <div class="box">
+            <p>List all sections with page numbers:</p>
+            <ul>
+                <li>1. Introduction ..... Page 2</li>
+                <li>2. Main Body ..... Page 3</li>
+                <li>3. Recommendations ..... Page 6</li>
+                <li>4. Conclusion ..... Page 8</li>
+                <li>5. References ..... Page 9</li>
+            </ul>
+        </div>
+
+        <h2>Introduction Section</h2>
+        <div class="word-count">150 WORDS</div>
+        
+        <div class="box">
+            <h3>What to Write:</h3>
+            <ul>
+                <li>Brief history of Tesco (use the case study)</li>
+                <li>Tesco's current position in UK market</li>
+                <li>What this report will cover</li>
+            </ul>
+        </div>
+
+        <div class="example">
+            <strong>⚠️ STRUCTURE ONLY - DO NOT COPY THESE WORDS!</strong><br><br>
+            <strong>Sentence 1:</strong> [Introduce what Tesco is]<br>
+            <strong>Sentence 2:</strong> [State what this report will examine]<br>
+            <strong>Sentence 3:</strong> [Mention Tesco's past success]<br>
+            <strong>Sentence 4:</strong> [Mention the challenges Tesco faced]<br>
+            <strong>Sentence 5:</strong> [State what the report will analyse and recommend]<br><br>
+            <strong>🚫 WRITE YOUR OWN WORDS - These are just placeholders!</strong>
+        </div>
+
+        <div class="box success">
+            <h3>📖 Where to Find Information:</h3>
+            <ul>
+                <li><strong>Case Study</strong> - Read pages 2-3 carefully</li>
+                <li><strong>Fahy & Jobber textbook</strong> - Check Table of Contents for "Marketing" or "Introduction" chapters</li>
+                <li><strong>Other ARU textbooks</strong> - Kotler & Armstrong, any business studies books</li>
+                <li><strong>BBC News</strong> - Search "Tesco UK supermarket"</li>
+                <li><strong>Your lecture notes</strong> - Check Moodle resources</li>
+            </ul>
+            <p style="margin-top: 10px;"><strong>⚠️ Always check the textbook Table of Contents yourself - don't assume chapter numbers!</strong></p>
+        </div>
+    </div>
+
+    <!-- SLIDE 3: MAIN BODY PART 1 -->
+    <div class="slide" id="slide3">
+        <h1>📊 SECTION 2: Main Body (Part 1 of 3)</h1>
+        <div class="word-count">TOTAL MAIN BODY: 700 WORDS</div>
+        
+        <h2>Part A: Customer Demand Changes (~250 words)</h2>
+        
+        <div class="box">
+            <h3>Heading to Use:</h3>
+            <p><strong>"2.1 Changes in Customer Demand and Shopping Behaviour"</strong></p>
+        </div>
+
+        <div class="box">
+            <h3>What to Write About:</h3>
+            <table>
+                <tr>
+                    <th>Topic</th>
+                    <th>What to Explain</th>
+                    <th>Where to Find Info</th>
+                </tr>
+                <tr>
+                    <td><strong>Price Sensitivity</strong></td>
+                    <td>Customers choosing Aldi & Lidl for cheaper prices</td>
+                    <td>Case study + Fahy & Jobber (search index for "Pricing")</td>
+                </tr>
+                <tr>
+                    <td><strong>Quality Demand</strong></td>
+                    <td>Horse meat scandal damaged trust in quality</td>
+                    <td>Case study + search "Tesco horse meat scandal"</td>
+                </tr>
+                <tr>
+                    <td><strong>Trust in Brands</strong></td>
+                    <td>Accounting scandal reduced customer trust</td>
+                    <td>Case study + Financial Times articles</td>
+                </tr>
+                <tr>
+                    <td><strong>Convenience</strong></td>
+                    <td>Online shopping, home delivery demand</td>
+                    <td>Fahy & Jobber (search index for "Distribution" or "Channels")</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="example">
+            <strong>🚫 PARAGRAPH STRUCTURE - NO COPYING!</strong><br><br>
+            <strong>Sentence 1:</strong> [Make a claim about how price sensitivity affected Tesco]<br>
+            <strong>Sentence 2:</strong> [Give evidence from the case study with citation]<br>
+            <strong>Sentence 3:</strong> [Quote or paraphrase from textbook with page number]<br>
+            <strong>Sentence 4:</strong> [Explain what this meant for Tesco's customers]<br><br>
+            <strong>⚠️ This is STRUCTURE only - You must find your OWN evidence and write in YOUR OWN WORDS!</strong>
+        </div>
+
+        <div class="box danger">
+            <h3>🚫 DO NOT COPY FROM THESE SLIDES!</h3>
+            <p>Write everything in your own words. Turnitin will catch copying!</p>
+        </div>
+
+        <div class="box success">
+            <h3>✅ Don't Forget:</h3>
+            <ul>
+                <li><strong>In-text citations:</strong> (Fahy and Jobber, 2022, p.45) or (Case Study, 2022)</li>
+                <li>Every claim needs a citation - who said it?</li>
+                <li>Use business terms like "market share", "consumer behaviour"</li>
+                <li>Remember Harvard style from your <strong>Learning to Learn</strong> class!</li>
+            </ul>
+        </div>
+
+        <div class="box warning">
+            <h3>📚 Harvard Referencing Reminders:</h3>
+            <ul>
+                <li><strong>In-text:</strong> Author (Year) or (Author, Year)</li>
+                <li><strong>With page:</strong> (Author, Year, p.23)</li>
+                <li><strong>Two authors:</strong> Fahy and Jobber (2022)</li>
+                <li><strong>Website:</strong> (BBC News, 2025)</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 4: MAIN BODY PARTS 2 & 3 -->
+    <div class="slide" id="slide4">
+        <h1>📊 SECTION 2: Main Body (Parts 2 & 3)</h1>
+        
+        <h2>Part B: Marketing Approaches (~200 words)</h2>
+        
+        <div class="box">
+            <h3>Heading to Use:</h3>
+            <p><strong>"2.2 Marketing Approaches for Competitive Advantage"</strong></p>
+        </div>
+
+        <div class="box">
+            <h3>What to Discuss:</h3>
+            <ul>
+                <li><strong>Pricing Strategy</strong> - Tesco Clubcard prices, price matching</li>
+                <li><strong>Product Quality</strong> - Finest range for premium customers</li>
+                <li><strong>Loyalty Cards</strong> - Clubcard data to understand customers</li>
+                <li><strong>Store Experience</strong> - Improved store design and layout</li>
+                <li><strong>Promotions</strong> - Special offers, seasonal campaigns</li>
+            </ul>
+            <p><strong>Find this in:</strong> Fahy & Jobber textbook - check index for "Marketing Mix", "Product Strategy", "Pricing", "Promotion"</p>
+        </div>
+
+        <h2>Part C: Strategic Analysis Tool (~250 words)</h2>
+        
+        <div class="box warning">
+            <h3>⚠️ YOU MUST CHOOSE ONE TOOL:</h3>
+        </div>
+
+        <table>
+            <tr>
+                <th>Tool</th>
+                <th>What It Does</th>
+                <th>Where to Find It</th>
+            </tr>
+            <tr>
+                <td><strong>SWOT Analysis</strong><br>(EASIEST)</td>
+                <td>Strengths, Weaknesses, Opportunities, Threats of Tesco</td>
+                <td>Fahy & Jobber - search index for "SWOT"<br>Your lecture notes on strategic analysis</td>
+            </tr>
+            <tr>
+                <td><strong>PESTEL Analysis</strong></td>
+                <td>Political, Economic, Social, Technological, Environmental, Legal factors</td>
+                <td>Fahy & Jobber - search index for "PESTEL" or "macro environment"<br>Your lecture notes</td>
+            </tr>
+            <tr>
+                <td><strong>Demand & Supply</strong></td>
+                <td>How price changes affect customer demand</td>
+                <td>Any Economics textbook from ARU library (Sloman, Begg & Ward, etc.)<br>Economics lecture notes</td>
+            </tr>
+        </table>
+
+        <div class="box warning">
+            <p><strong>⚠️ Use the textbook INDEX or TABLE OF CONTENTS to find these topics - don't rely on chapter numbers from these slides!</strong></p>
+        </div>
+
+        <div class="box success">
+            <h3>Heading to Use:</h3>
+            <p><strong>"2.3 Strategic Analysis: SWOT Analysis of Tesco"</strong></p>
+            <p>(or PESTEL / Demand & Supply depending on your choice)</p>
+        </div>
+
+        <div class="example">
+            <strong>🚫 SWOT STRUCTURE - NO COPYING!</strong><br><br>
+            <strong>Strengths:</strong> [List 3-4 positive things Tesco has - use case study + research]<br>
+            <strong>Weaknesses:</strong> [List 3-4 negative internal issues - use case study]<br>
+            <strong>Opportunities:</strong> [List 3-4 external chances for growth - research trends]<br>
+            <strong>Threats:</strong> [List 3-4 external dangers - competitors, economy, etc.]<br><br>
+            <strong>⚠️ Find YOUR OWN examples from the case study and your research!</strong>
+        </div>
+
+        <div class="box danger">
+            <h3>🚫 REMEMBER:</h3>
+            <ul>
+                <li>Don't copy SWOT examples from Google or these slides</li>
+                <li>Use evidence from YOUR sources</li>
+                <li>Cite where you found each point</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: RECOMMENDATIONS -->
+    <div class="slide" id="slide5">
+        <h1>💡 SECTION 3: Recommendations</h1>
+        <div class="word-count">500 WORDS</div>
+        
+        <div class="box">
+            <h3>Main Heading:</h3>
+            <p><strong>"3. Recommendations for Tesco's Future Success"</strong></p>
+        </div>
+
+        <h2>Area 1: Rebuild Trust, Quality & Value (~150 words)</h2>
+        <div class="box">
+            <h3>Subheading: "3.1 Rebuilding Customer Trust and Perceptions"</h3>
+            <p><strong>What to Recommend:</strong></p>
+            <ul>
+                <li><strong>Transparency</strong> - Clear communication about sourcing and pricing</li>
+                <li><strong>Quality Assurance</strong> - Better supplier checks (after horse meat scandal)</li>
+                <li><strong>Value Campaigns</strong> - "Aldi Price Match" or similar schemes</li>
+                <li><strong>Customer Service</strong> - Staff training, complaint handling</li>
+            </ul>
+        </div>
+
+        <h2>Area 2: Compete with Discounters (~200 words)</h2>
+        <div class="box">
+            <h3>Subheading: "3.2 Adapting to Competitive Pressures"</h3>
+            <p><strong>What to Recommend:</strong></p>
+            <ul>
+                <li><strong>Price Matching</strong> - Match Aldi/Lidl prices on key items</li>
+                <li><strong>Own Brand Focus</strong> - Promote Tesco Value range</li>
+                <li><strong>Digital Innovation</strong> - Improve online shopping, mobile app</li>
+                <li><strong>Convenience Stores</strong> - Tesco Express for quick shopping</li>
+                <li><strong>Sustainability</strong> - Eco-friendly packaging (growing customer demand)</li>
+            </ul>
+        </div>
+
+        <h2>Area 3: Evaluation of Recommendations (~150 words)</h2>
+        <div class="box">
+            <h3>Subheading: "3.3 Evaluation and Expected Outcomes"</h3>
+            <p><strong>Explain WHY These Will Work:</strong></p>
+            <ul>
+                <li>Link to marketing theory from Fahy & Jobber</li>
+                <li>Give examples from other successful companies</li>
+                <li>Explain long-term benefits (increased market share, customer loyalty)</li>
+                <li>Be realistic - mention potential challenges</li>
+            </ul>
+        </div>
+
+        <div class="example">
+            <strong>🚫 EVALUATION STRUCTURE - NO COPYING!</strong><br><br>
+            <strong>Sentence 1:</strong> [Link recommendations to a theory from textbook with citation]<br>
+            <strong>Sentence 2:</strong> [Explain what the theory says]<br>
+            <strong>Sentence 3:</strong> [Explain how this applies to Tesco]<br>
+            <strong>Sentence 4:</strong> [Give an example or evidence]<br>
+            <strong>Sentence 5:</strong> [Mention potential challenges or limitations]<br><br>
+            <strong>⚠️ Write YOUR OWN evaluation - don't copy this structure word-for-word!</strong>
+        </div>
+
+        <div class="box danger">
+            <h3>🚫 CRITICAL REMINDER:</h3>
+            <p><strong>DO NOT use AI to write this section!</strong> Tutors can see AI detection. Write in your own words based on your research.</p>
+        </div>
+
+        <div class="box success">
+            <h3>📖 Reference Sources:</h3>
+            <ul>
+                <li>Fahy & Jobber - search index for "Relationship Marketing", "Customer Loyalty", "Marketing Strategy"</li>
+                <li>Other marketing textbooks (Kotler, Baines, etc.)</li>
+                <li>Economics textbooks (if using Demand/Supply)</li>
+                <li>Guardian articles on Tesco strategy</li>
+                <li>BBC Business news on supermarkets</li>
+                <li>Financial Times business analysis</li>
+                <li>Tesco annual reports (available online)</li>
+                <li>Your lecture slides from Moodle</li>
+            </ul>
+            <p style="margin-top: 10px;"><strong>⚠️ Always check references are REAL - don't make up sources!</strong></p>
+        </div>
+    </div>
+
+    <!-- SLIDE 6: CONCLUSION & CHECKLIST -->
+    <div class="slide" id="slide6">
+        <h1>✅ SECTION 4: Conclusion & Final Checklist</h1>
+        
+        <h2>Conclusion Section</h2>
+        <div class="word-count">150 WORDS</div>
+        
+        <div class="box">
+            <h3>Heading: "4. Conclusion"</h3>
+            <p><strong>What to Write:</strong></p>
+            <ul>
+                <li>Summarize Tesco's main challenges</li>
+                <li>Briefly mention key findings from your analysis</li>
+                <li>Restate main recommendations (1 sentence)</li>
+                <li>Final statement about Tesco's future prospects</li>
+            </ul>
+        </div>
+
+        <div class="box success">
+            <h3>✅ Remember:</h3>
+            <ul>
+                <li>Summarize your key findings clearly</li>
+                <li>Keep it focused and concise</li>
+                <li>End with a strong final statement</li>
+            </ul>
+        </div>
+
+        <h2>References Section</h2>
+        <div class="box">
+            <h3>Heading: "5. References"</h3>
+            <p><strong>Use Harvard Referencing from your Learning to Learn class!</strong></p>
+        </div>
+
+        <div class="box warning">
+            <h3>📚 Harvard Style Reference List Rules:</h3>
+            <ul>
+                <li>Alphabetical order by author surname</li>
+                <li>Hanging indent (second line indented)</li>
+                <li>Double check spelling of authors and titles</li>
+                <li>Include ALL sources you cited in the report</li>
+                <li><strong>Make sure references are REAL</strong> - don't invent fake sources!</li>
+            </ul>
+        </div>
+
+        <div class="box success">
+            <h3>✅ Harvard Reference Formats:</h3>
+            <p><strong>Book:</strong><br>
+            Author, A. and Author, B. (Year) <em>Title of book</em>. Edition. Place: Publisher.</p>
+            
+            <p><strong>Website/Online article:</strong><br>
+            Author/Organization (Year) <em>Title of article</em>. Available at: URL (Accessed: Date).</p>
+            
+            <p><strong>Journal article:</strong><br>
+            Author, A. (Year) 'Article title', <em>Journal Name</em>, Volume(Issue), pp. page numbers.</p>
+        </div>
+
+        <div class="example">
+            <strong>Example References (FORMAT ONLY):</strong><br><br>
+            Fahy, J. and Jobber, D. (2022) <em>Foundations of marketing</em>. 7th edn. London: McGraw Hill.<br><br>
+            BBC News (2025) <em>[Article title]</em>. Available at: https://www.bbc.co.uk/[article-url] (Accessed: [Date]).<br><br>
+            [Author surname], [Initial]. (Year) <em>[Book title]</em>. [Edition]. [Place]: [Publisher].<br><br>
+            <strong>🚫 DO NOT COPY - These are FORMAT examples only!</strong><br>
+            <strong>⚠️ Use YOUR actual sources with correct details!</strong>
+        </div>
+
+        <div class="box danger">
+            <h3>🚨 WARNING - Fake References:</h3>
+            <ul>
+                <li><strong>DO NOT invent references</strong> - tutors will check!</li>
+                <li><strong>DO NOT use fake page numbers</strong></li>
+                <li><strong>DO NOT make up author names</strong></li>
+                <li>Only reference sources you actually read and used</li>
+                <li>If you can't find a source online, it might not exist!</li>
+            </ul>
+        </div>
+
+        <h2>📋 FINAL SUBMISSION CHECKLIST</h2>
+        <div class="box success">
+            <ul class="checklist">
+                <li>Cover page with Student ID (NO NAME)</li>
+                <li>AI Declaration sheet included</li>
+                <li>Table of contents with page numbers</li>
+                <li>All pages numbered</li>
+                <li>Word count: 1350-1650 words</li>
+                <li>Font: Arial 12, Line spacing: 1.5</li>
+                <li>At least 10 references in Harvard style</li>
+                <li>In-text citations throughout</li>
+                <li>All sections included (Intro, Main Body, Recommendations, Conclusion)</li>
+                <li>Strategic analysis tool used (SWOT/PESTEL/Demand & Supply)</li>
+                <li>File saved as .docx (Microsoft Word)</li>
+                <li>Submitted to Moodle > Turnitin BEFORE 2pm, Friday 13th March 2026</li>
+            </ul>
+        </div>
+
+        <div class="box danger">
+            <h3>🚫 ACADEMIC INTEGRITY - FINAL CHECK:</h3>
+            <ul>
+                <li><strong>NO AI used?</strong> (ChatGPT, Grammarly AI, or any AI tools)</li>
+                <li><strong>Everything in YOUR OWN WORDS?</strong> (Paraphrased properly)</li>
+                <li><strong>Nothing copied from these slides?</strong></li>
+                <li><strong>All references are REAL?</strong> (Not invented)</li>
+                <li><strong>Checked references exist?</strong> (Google them to verify)</li>
+            </ul>
+        </div>
+
+        <div class="box warning">
+            <h3>📊 Understanding Turnitin:</h3>
+            <p><strong>When you submit, you will see:</strong></p>
+            <ul>
+                <li><strong>Similarity Score</strong> - Shows how much matches other sources</li>
+                <li>This should be under 20% (lower is better)</li>
+                <li>High similarity = you copied too much</li>
+            </ul>
+            <p style="margin-top: 10px;"><strong>What you WON'T see (but tutor will):</strong></p>
+            <ul>
+                <li><strong>AI Detection Score</strong> - Shows if AI wrote your work</li>
+                <li>Tutors can see this percentage</li>
+                <li>High AI score = serious academic integrity issue</li>
+            </ul>
+            <p style="margin-top: 10px; color: #d9534f;"><strong>⚠️ These are TWO DIFFERENT THINGS - both must be low!</strong></p>
+        </div>
+
+        <div class="box success">
+            <h3>✅ How to Keep Scores Low:</h3>
+            <ul>
+                <li><strong>Paraphrase</strong> - Don't copy sentences, rewrite in your words</li>
+                <li><strong>Use quotes sparingly</strong> - Only when exact words are important</li>
+                <li><strong>Write yourself</strong> - Don't use AI to generate text</li>
+                <li><strong>Cite properly</strong> - Use Harvard referencing for all sources</li>
+                <li><strong>Be original</strong> - Your own analysis and thinking</li>
+            </ul>
+        </div>
+
+        <div class="box success">
+            <h3>✅ QUALITY CHECK - Read Through:</h3>
+            <ul>
+                <li>Read your report out loud - does it flow well?</li>
+                <li>Use Microsoft Word spell check</li>
+                <li>Check your word count in Word (bottom left corner)</li>
+                <li>Ask a friend to read it - is it clear?</li>
+                <li>Check all references are formatted correctly</li>
+            </ul>
+        </div>
+
+        <div class="box" style="text-align: center; margin-top: 30px; background: #fff3cd; border-left: 4px solid #ffc107;">
+            <h2 style="color: #856404;">⚠️ FINAL WARNING ⚠️</h2>
+            <p style="font-size: 1.2em; margin: 15px 0; font-weight: bold; color: #856404;">
+                DO NOT COPY ANYTHING FROM THESE SLIDES!
+            </p>
+            <p style="margin: 10px 0;">
+                These slides show you STRUCTURE and FORMAT only.
+            </p>
+            <p style="margin: 10px 0;">
+                You must find your OWN evidence and write in YOUR OWN WORDS.
+            </p>
+            <p style="margin: 10px 0; font-weight: bold;">
+                Turnitin WILL catch copying. Your tutor WILL see AI detection.
+            </p>
+        </div>
+
+        <div class="box" style="text-align: center; margin-top: 20px;">
+            <h2 style="color: #28a745;">🎉 GOOD LUCK! 🎉</h2>
+            <p style="font-size: 1.1em; margin-top: 10px;">You can do this! Follow this guide step by step.</p>
+            <p style="margin-top: 15px;"><strong>Remember:</strong></p>
+            <ul style="text-align: left; display: inline-block; margin-top: 10px;">
+                <li>Write in YOUR own words</li>
+                <li>Don't use AI</li>
+                <li>Paraphrase everything</li>
+                <li>Check references are real</li>
+                <li>Use Harvard referencing from Learning to Learn class</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Questions? Ask your teacher NOW before you start!</strong></p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="navigation">
+        <button id="prevBtn" onclick="changeSlide(-1)">← Previous</button>
+        <div class="slide-number" id="slideNumber">Slide 1 of 6</div>
+        <button id="nextBtn" onclick="changeSlide(1)">Next →</button>
+    </div>
+</div>
+
+<script>
+    let currentSlide = 1;
+    const totalSlides = 6;
+
+    function showSlide(n) {
+        const slides = document.getElementsByClassName('slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const slideNumber = document.getElementById('slideNumber');
+
+        if (n > totalSlides) currentSlide = totalSlides;
+        if (n < 1) currentSlide = 1;
+
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].classList.remove('active');
+        }
+
+        slides[currentSlide - 1].classList.add('active');
+
+        prevBtn.disabled = (currentSlide === 1);
+        nextBtn.disabled = (currentSlide === totalSlides);
+
+        slideNumber.textContent = `Slide ${currentSlide} of ${totalSlides}`;
+
+        // Scroll to top when changing slides
+        window.scrollTo(0, 0);
+    }
+
+    function changeSlide(n) {
+        currentSlide += n;
+        showSlide(currentSlide);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'ArrowLeft') changeSlide(-1);
+        if (event.key === 'ArrowRight') changeSlide(1);
+    });
+
+    // Initialize
+    showSlide(currentSlide);
+</script>
+```
+
+</body>
+</html>
